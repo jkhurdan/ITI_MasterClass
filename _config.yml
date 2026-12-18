@@ -1,0 +1,7 @@
+title: My Docs Site
+description: Course materials and guides
+remote_theme: just-the-docs/just-the-docs
+color_scheme: dark # or light
+
+# Optional: adds a search bar and clean nav
+search_enabled: true
