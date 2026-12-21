@@ -35,6 +35,6 @@ You training sessions will be split into the following areas:
 
 
 <hr>
-<p class="text-small text-grey-dk-100 mb-0">
+<p class="text-small text-grey-lt-100 mb-0">
   This training does not represent legal advice. The opinions and lessons are those of the authors and do not necessarily reflect the official policy or position of Rutgers University. Rutgers University is not liable for any damages arising in contract, tort or otherwise from the use of or inability to use the materials in closed, or from any actions or decisions taken as a result of using the materials enclosed.
   </p>
