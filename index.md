@@ -16,14 +16,14 @@ It is the end of the year and there are 3 people sitting in the room, celebratin
 At the end of this internship, you will possess the experience and knowledge to be all three of those personas. 
 
 ## Internship structure
-The course will split into 2 parts:
+The course will be split into 2 parts:
 1. Hnads-on-learning and experience: 
 <br>  You will be assigned a full time staff member, who will walk you through how to conduct audits for accessibility, and document its findings; You will then meet with website and software developers to relay the information you have found, and make recommendations as necessary. 
 2. Hybrid learning sessions:
-<br> You will be provided self-paced, and virtual/in-person training sessions. These will enhances your understanding of key accessibility and leadership topics.
+<br> You will be provided self-paced, and virtual/in-person training sessions. These will enhance your understanding of key accessibility and leadership topics.
 
 ### Training Summary:
-You training sessions will be split into the following areas:
+Your training sessions will be split into the following areas:
 
 1. Disability Awareness and Etiquette
 2. Automated and Manual Testing
