@@ -5,3 +5,20 @@ color_scheme: dark # or light
 
 # Optional: adds a search bar and clean nav
 search_enabled: true
+
+# Call outs
+callouts:
+  highlight:
+    color: yellow
+  important:
+    title: Important
+    color: purple
+  new:
+    title: New
+    color: green
+  note:
+    title: Note
+    color: blue
+  warning:
+    title: Warning
+    color: red
