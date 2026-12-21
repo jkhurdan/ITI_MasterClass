@@ -5,3 +5,13 @@ color_scheme: dark # or light
 
 # Optional: adds a search bar and clean nav
 search_enabled: true
+
+# Back to top link (only displays if other footer elements are active)
+back_to_top: true
+back_to_top_text: "Back to top"
+
+# Last edited timestamp (requires `last_modified_date` in page front matter)
+last_edit_timestamp: true
+last_edit_time_format: "%b %e %Y at %I:%M %p"
+
+
