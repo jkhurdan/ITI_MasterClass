@@ -25,9 +25,6 @@ The course will split into 2 parts:
 ### Training Summary:
 You training sessions will be split into the following areas:
 
-1. TOC
-{:toc}
-
 1. Disability Awareness and Etiquette
 2. Automated and Manual Testing
 3. Disability Personas
