@@ -22,3 +22,12 @@ callouts:
   warning:
     title: Warning
     color: red
+  disclaimer:
+    title: Disclaimer
+    color: red
+
+# Mermaid
+mermaid:
+  # Version of mermaid library
+  # Pick an available version from https://cdn.jsdelivr.net/npm/mermaid/
+  version: "13.0.0"
